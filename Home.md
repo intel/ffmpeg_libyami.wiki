@@ -27,3 +27,41 @@ ffmpeg.
   * `yamivpp' is used to filter VA surfaces, for e.g. scaling, This filter is also used to upload raw
     YUV pixels into VA surfaces.
 
+Features
+--------
+
+  * libyami support master/apache branch (https://github.com/01org/libyami.git)
+  * libyami H.264 AVC decoder
+  * libyami HEVC decoder
+  * libyami VP8 decoder
+  * libyami H.264 AVC encoder
+  * libyami VP8 encoder
+  * Support for major HW video decoding solutions on Linux (AMD, Intel, NVIDIA)
+  * Support for HW video encoding on Intel HD Graphics hardware
+  * Support for VA Video Processing APIs (VA/VPP)
+    - Scaling
+
+Requirements
+------------
+
+Software requirements
+
+  * libva:
+      git clone git://anongit.freedesktop.org/vaapi/libva
+
+  * intel-driver:
+      git clone git://anongit.freedesktop.org/vaapi/intel-driver
+
+  * libyami:
+      git clone https://github.com/01org/libyami.git
+
+
+Hardware requirements
+
+  * AMD platforms with UVD2 (XvBA supported)
+  * Intel Eaglelake (G45)
+  * Intel Ironlake, Sandybridge, Ivybridge, Haswell and Broadwell (HD Graphics)
+  * Intel BayTrail, Braswell
+  * Intel Poulsbo (US15W)
+  * Intel Medfield or Cedar Trail
+  * NVIDIA platforms with PureVideo (VDPAU supported)
