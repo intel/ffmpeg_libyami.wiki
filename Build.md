@@ -5,7 +5,7 @@ Get the source code
 
     * git clone git://anongit.freedesktop.org/vaapi/libva
     * git clone git://anongit.freedesktop.org/vaapi/intel-driver
-    * git clone https://github.com/01org/libyami.git
+    * git clone -b apache https://github.com/01org/libyami.git
     * git clone https://github.com/01org/ffmpeg_libyami.git
  
 Create the install directory
@@ -57,7 +57,7 @@ env.txt setting the build env as follow
 
     echo "* libva & intel-driver:      git clean -dxf && ./autogen.sh --prefix=\$VAAPI_PREFIX && make -j8 && make install"
     echo "* libyami:    git clean -dxf && ./autogen.sh --prefix=\$LIBYAMI_PREFIX --enable-tests  && make -j8 && make install"
-    echo "* ffmpeg_libyami:     git clean -dxf && ./configure --prefix=\$FFMPEG_PREFIX --enable-libyami --disable-doc --disable-stripping  --enable-debug=3 && make -j8 && make install"
+    echo "* ffmpeg_libyami:     git clean -dxf && ./configure --prefix=\$FFMPEG_PREFIX --enable-libyami --disable-doc --disable-stripping  --enable-debug=3 --enable-version3 && make -j8 && make install"
  
 Follow the env.sh, build the source code
 -----------------------------------------
