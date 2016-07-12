@@ -65,3 +65,9 @@ Hardware requirements
   * Intel Poulsbo (US15W)
   * Intel Medfield or Cedar Trail
   * NVIDIA platforms with PureVideo (VDPAU supported)
+
+Reporting Bugs
+--------------
+
+Bugs can be reported in the github system at:
+  <[https://github.com/01org/ffmpeg_libyami/issues/new](https://github.com/01org/ffmpeg_libyami/issues/new)>
