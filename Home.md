@@ -53,7 +53,7 @@ Software requirements
       git clone git://anongit.freedesktop.org/vaapi/intel-driver
 
   * libyami:
-      git clone https://github.com/01org/libyami.git
+      git clone -b apache https://github.com/01org/libyami.git
 
 
 Hardware requirements
