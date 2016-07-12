@@ -70,3 +70,12 @@ Check the build
 After build finished, you can check the ffmpeg libyami h.264 transcode with the command:
 
     $ ./ffmpeg -y -c:v libyami_h264 -i skyfall2-trailer.mp4 -vf "yamivpp=w=720:h=480:pipeline=1" -an -c:v libyami_h264 testvpp.ts
+
+FATE
+----
+
+After build finished, you can used FATE(FFmpeg Automated Testing Environment) run regression test suite like this:
+
+    $ make fate-libyami-h264 SAMPLES=fate-suite/
+
+For FATE, more information you can refer to the link [https://www.ffmpeg.org/fate.html](https://www.ffmpeg.org/fate.html)
