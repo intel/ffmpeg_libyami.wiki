@@ -5,12 +5,10 @@
 # Added hwcontext_yami
 - [ ] used hwcontext/hwdevice/hwframe
 
-# Support other encoders/vpp
-- [ ] VC1 encoder, Q3
-- [ ] MPEG2 encoder, Q3
-- [ ] VP9 encoder, Q3
+# Support other decoders/encoders/vpp
+- [ ] HEVC 10bits, Q4
+- [ ] VC1 decoder, Q3
+- [ ] MPEG2 decoder, Q3
+- [ ] VP9 decoder, Q3
 - [ ] Deinterlacing
 
-# Support other decoders
-
-- [ ] HEVC 10bits, Q4
