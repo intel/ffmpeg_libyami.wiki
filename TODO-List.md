@@ -1,5 +1,5 @@
 # Move to co-work with libyami apache branch
-- [x] Move the decoder to co-work with libyami apache branch
+- [x] Move the decoder/encoder/VPP to co-work with libyami apache branch
 - [X] Used the external surfaces pool
 
 # Added hwcontext_yami
