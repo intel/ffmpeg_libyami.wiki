@@ -6,9 +6,11 @@
 - [ ] used hwcontext/hwdevice/hwframe
 
 # Support other decoders/encoders/vpp
-- [ ] HEVC 10bits, Q4
+- [ ] HEVC 10bits decoder, Q4
 - [x] VC1 decoder, Q3
 - [x] MPEG2 decoder, Q3
 - [x] VP9 decoder, Q3
-- [ ] Deinterlacing
+- [x] Deinterlacing (only Bob supported)
+- [x] De-noise
+- [x] Sharpless
 
