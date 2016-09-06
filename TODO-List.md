@@ -14,5 +14,5 @@
 - [ ] VP9 10bits decoder, Q4
 - [x] Deinterlacing (only Bob supported)
 - [x] De-noise
-- [x] Sharpless
+- [x] Sharpness
 
