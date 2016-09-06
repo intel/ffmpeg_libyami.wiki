@@ -18,6 +18,18 @@ ffmpeg.
     on the underlying hardware capabilities. This decoder is also able
     to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
 
+  * `libyami_vp9' decoder is used to decode vp9 video to VA surfaces, depending
+    on the underlying hardware capabilities. This decoder is also able
+    to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
+
+  * `libyami_vc1' decoder is used to decode vc1 video to VA surfaces, depending
+    on the underlying hardware capabilities. This decoder is also able
+    to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
+
+ * `libyami_mpeg2' decoder is used to decode mpeg2 video to VA surfaces, depending
+    on the underlying hardware capabilities. This decoder is also able
+    to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
+
   * `libyami_h264' encoder is used to encode into H.264 AVC videos. By default, raw format bitstreams
     are generated. In the pipeline mode, it's will used VA surfaces as input.
 
@@ -34,12 +46,18 @@ Features
   * libyami H.264 AVC decoder
   * libyami HEVC decoder
   * libyami VP8 decoder
+  * libyami VP9 decoder
+  * libyami VC1 decoder
+  * libyami mpeg2 decoder
   * libyami H.264 AVC encoder
   * libyami VP8 encoder
   * Support for major HW video decoding solutions on Linux (AMD, Intel, NVIDIA)
   * Support for HW video encoding on Intel HD Graphics hardware
   * Support for VA Video Processing APIs (VA/VPP)
     - Scaling
+    - De-noise
+    - Sharpness
+    - De-interlance
 
 Requirements
 ------------
