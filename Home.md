@@ -26,7 +26,7 @@ ffmpeg.
     on the underlying hardware capabilities. This decoder is also able
     to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
 
- * `libyami_mpeg2' decoder is used to decode mpeg2 video to VA surfaces, depending
+  * `libyami_mpeg2' decoder is used to decode mpeg2 video to VA surfaces, depending
     on the underlying hardware capabilities. This decoder is also able
     to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
 
