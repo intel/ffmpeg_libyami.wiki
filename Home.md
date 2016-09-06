@@ -57,7 +57,7 @@ Features
     - Scaling
     - De-noise
     - Sharpness
-    - De-interlance
+    - De-interlace
 
 Requirements
 ------------
