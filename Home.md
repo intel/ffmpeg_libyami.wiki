@@ -36,6 +36,9 @@ ffmpeg.
   * `libyami_vp8' encoder is used to encode into vp8 videos. By default, raw format bitstreams
     are generated. In the pipeline mode, it's will used VA surfaces as input.
 
+  * `libyami_hevc' encoder is used to encode into H.265/HEVC 8bit/10bit videos. By default, raw format bitstreams
+    are generated. In the pipeline mode, it's will used VA surfaces as input.
+
   * `yamivpp' is used to filter VA surfaces, for e.g. scaling, This filter is also used to upload raw
     YUV pixels into VA surfaces.
 
@@ -43,14 +46,15 @@ Features
 --------
 
   * libyami support master/apache branch (https://github.com/01org/libyami.git)
-  * libyami H.264 AVC decoder
-  * libyami HEVC decoder
-  * libyami VP8 decoder
-  * libyami VP9 decoder
-  * libyami VC1 decoder
-  * libyami mpeg2 decoder
-  * libyami H.264 AVC encoder
-  * libyami VP8 encoder
+  * libyami H.264 8bit AVC decoder
+  * libyami HEVC 8bit/10bit decoder
+  * libyami VP8 8bit decoder
+  * libyami VP9 8bit/10bit decoder
+  * libyami VC1 8bit decoder
+  * libyami mpeg2 8bit decoder
+  * libyami H.264 AVC 8bit encoder
+  * libyami VP8 8bit encoder
+  * libyami H.265/HEVC 8bit/10bit encoder
   * Support for major HW video decoding solutions on Linux (AMD, Intel, NVIDIA)
   * Support for HW video encoding on Intel HD Graphics hardware
   * Support for VA Video Processing APIs (VA/VPP)
