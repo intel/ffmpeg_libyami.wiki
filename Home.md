@@ -10,7 +10,7 @@ ffmpeg.
     on the underlying hardware capabilities. This decoder is also able
     to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
 
-  * `libyami_hevc' decoder is used to decode HEVC(h265) video to VA surfaces, depending
+  * `libyami_hevc' decoder is used to decode HEVC(h265) 8bits/10bits video to VA surfaces, depending
     on the underlying hardware capabilities. This decoder is also able
     to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
 
@@ -18,7 +18,7 @@ ffmpeg.
     on the underlying hardware capabilities. This decoder is also able
     to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
 
-  * `libyami_vp9' decoder is used to decode vp9 video to VA surfaces, depending
+  * `libyami_vp9' decoder is used to decode vp9 8bits/10bits video to VA surfaces, depending
     on the underlying hardware capabilities. This decoder is also able
     to download the decoded surface to raw YUV buffers(AVFrame) if don't used the pipeline mode.
 
@@ -34,6 +34,9 @@ ffmpeg.
     are generated. In the pipeline mode, it's will used VA surfaces as input.
 
   * `libyami_vp8' encoder is used to encode into vp8 videos. By default, raw format bitstreams
+    are generated. In the pipeline mode, it's will used VA surfaces as input.
+
+  * `libyami_vp9' encoder is used to encode into vp9 videos. By default, raw format bitstreams
     are generated. In the pipeline mode, it's will used VA surfaces as input.
 
   * `libyami_hevc' encoder is used to encode into H.265/HEVC 8bit/10bit videos. By default, raw format bitstreams
@@ -54,6 +57,7 @@ Features
   * libyami mpeg2 8bit decoder
   * libyami H.264 AVC 8bit encoder
   * libyami VP8 8bit encoder
+  * libyami VP9 8bit encoder
   * libyami H.265/HEVC 8bit/10bit encoder
   * Support for major HW video decoding solutions on Linux (AMD, Intel, NVIDIA)
   * Support for HW video encoding on Intel HD Graphics hardware
@@ -84,6 +88,8 @@ Hardware requirements
   * Intel Eaglelake (G45)
   * Intel Ironlake, Sandybridge, Ivybridge, Haswell and Broadwell (HD Graphics)
   * Intel BayTrail, Braswell
+  * Intel Apollo Lake
+  * Intel Kaby Lake
   * Intel Poulsbo (US15W)
   * Intel Medfield or Cedar Trail
   * NVIDIA platforms with PureVideo (VDPAU supported)
